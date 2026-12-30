@@ -1,6 +1,6 @@
 # Hi 👋, I'm Saargunam Rajagopal Venkatesh !
 
-**Senior Cloud Infrastructure Engineer** specializing in **Linux** and **Kubernetes**.
+**Senior Cloud Infrastructure Engineer** specializing in **Linux** and **Kubernetes** and **AI**.
 
 I design, automate, and scale secure Cloud Native architectures.
 
